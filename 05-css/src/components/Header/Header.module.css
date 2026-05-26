@@ -1,0 +1,10 @@
+.header{
+  background-color: lightblue;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 10px;
+  padding: 15px 25px;
+  border-radius: 5px;
+}

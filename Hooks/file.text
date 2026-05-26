@@ -1,0 +1,13 @@
+Additiional functions in ReactJS :       
+
+       useState ---> State ko manage karne ke liye.
+
+       useEffect ---> Side effects handle karne ke liye (Like API call, DOM manipulation, event listener).
+
+       useContext ---> Global state ko consume karne ke lfiye without prop drilling.
+
+       useReducer ---> Complex state management ke liye (Redux jaise chhote version).
+
+       useRef ---> Mutable values hold karne ke liye jo re-render trigger na karein, ya DOM access karne ke liye.
+
+       useMemo & useCallback ---> Optimization ke liye, unnecessary re-render avoid karne ke liye.
